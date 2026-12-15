@@ -5,7 +5,7 @@ time-series charts, demographics, paginated entry/exit records and real-time Soc
 
 Built with **Next.js 16 (App Router) · React 19 · MUI 9 · Recharts · socket.io-client · TypeScript**.
 
-**Live demo:** _add your deployed URL here_
+**Live demo:** https://crowd-management-one.vercel.app/
 
 ## Run locally
 
