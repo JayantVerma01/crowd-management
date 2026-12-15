@@ -87,11 +87,11 @@ function LoginForm() {
 
 export default function LoginPage() {
   return (
-    <Box sx={{ minHeight: "100vh", display: "grid", gridTemplateColumns: { xs: "1fr", md: "1.1fr 1fr" } }}>
+    <Box sx={{ minHeight: "100dvh", height: { md: "100dvh" }, overflow: { md: "hidden" }, display: "grid", gridTemplateColumns: { xs: "1fr", md: "1.1fr 1fr" } }}>
       <Box
         sx={{
           display: { xs: "none", md: "flex" }, flexDirection: "column", justifyContent: "space-between",
-          p: 6, bgcolor: palette.pine, color: "#FBF6EA", position: "relative", overflow: "hidden",
+          p: { md: 4, lg: 6 }, minHeight: 0, bgcolor: palette.pine, color: "#FBF6EA", position: "relative", overflow: "hidden",
         }}
       >
         <Stack direction="row" spacing={1.5} sx={{ alignItems: "center" }}>
@@ -101,7 +101,7 @@ export default function LoginPage() {
           <Typography variant="h6" sx={{ color: "inherit" }}>Kloudspot</Typography>
         </Stack>
         <Box>
-          <Box sx={{ mb: 4, mx: -1 }}><CrowdArt /></Box>
+          <Box sx={{ mb: 3, mx: -1, maxHeight: "36vh", overflow: "hidden" }}><CrowdArt /></Box>
           <Typography variant="h3" sx={{ color: "inherit", maxWidth: 480, lineHeight: 1.15 }}>
             Know how busy it is, before it gets busy.
           </Typography>
