@@ -45,6 +45,8 @@ function LoginForm() {
       <Typography variant="h4" sx={{ mt: 0.5, mb: 0.5 }}>Welcome back</Typography>
       <Typography color="text.secondary" sx={{ mb: 3 }}>
         Use your tenant account to see what&apos;s happening on the floor.
+        Credential 1:- test@test.com / 1234567890 
+        Credential 2:- dummy@example.com / 1234567890
       </Typography>
 
       {params.get("expired") && !error && (
